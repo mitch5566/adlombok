@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lombok Island Adventure | 龍目島探索之旅</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <style>
+        /* Pixel Art Theme Customization */
+        :root {
+            --pixel-bg: #1a1a1a;
+            --pixel-card: #ffffff;
+            --pixel-accent: #38bdf8;
+            --pixel-border: #000000;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f4f8;
+            image-rendering: pixelated;
+        }
+
+        .pixel-font {
+            font-family: 'Press Start 2P', cursive;
+        }
+
+        .pixel-border {
+            border: 4px solid black;
+            box-shadow: 
+                4px 0px 0 0 black, 
+                -4px 0px 0 0 black, 
+                0px 4px 0 0 black, 
+                0px -4px 0 0 black,
+                8px 8px 0 0 rgba(0,0,0,0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .pixel-border:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 
+                4px 0px 0 0 black, 
+                -4px 0px 0 0 black, 
+                0px 4px 0 0 black, 
+                0px -4px 0 0 black,
+                12px 12px 0 0 rgba(0,0,0,0.15);
+        }
+
+        .pixel-btn {
+            position: relative;
+            display: inline-block;
+            padding: 8px 16px;
+            background: #ffce00;
+            border: 4px solid black;
+            text-transform: uppercase;
+            font-size: 0.7rem;
+            cursor: pointer;
+        }
+
+        .pixel-btn:active {
+            top: 2px;
+            left: 2px;
+        }
+
+        .section-tag {
+            background: #4ade80;
+            border: 2px solid black;
+            font-size: 0.75rem;
+            padding: 2px 8px;
+            display: inline-block;
+            margin-bottom: 8px;
+        }
+
+        .grid-bg {
+            background-size: 40px 40px;
+            background-image: radial-gradient(circle, #d1d5db 1px, rgba(0, 0, 0, 0) 1px);
+        }
+    </style>
+</head>
+<body class="grid-bg min-h-screen">
+
+    <header class="bg-blue-500 py-10 border-b-8 border-black">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="pixel-font text-white text-2xl md:text-4xl mb-4 leading-relaxed">LOMBOK ADVENTURE</h1>
+            <p class="text-white font-bold bg-black inline-block px-4 py-2">🌴 探索印尼龍目島的最美秘境 🌴</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+            
+            <div class="pixel-card bg-white p-6 pixel-border flex flex-col">
+                <div class="section-tag pixel-font text-[10px]">01 Land Cruise</div>
+                <h2 class="text-xl font-black mb-4">龍目島環島巡禮一日遊</h2>
+                <div class="flex-grow space-y-3 text-sm">
+                    <p class="font-bold border-b-2 border-dashed border-gray-300 pb-1">🕒 時長：10-11 小時</p>
+                    <ul class="space-y-2">
+                        <li>📍 <b>Malimbu / Malaka:</b> 吉利島與海灘絕佳拍照點</li>
+                        <li>📍 <b>Senaru:</b> 探訪 Tiu Kelep 與 Sendang Gile 雙瀑布</li>
+                        <li>📍 <b>Sembalun:</b> 壯闊山脈全景與彩色稻田地毯</li>
+                        <li>📍 <b>Sapit:</b> 隱藏版高山梯田景觀</li>
+                    </ul>
+                    <div class="bg-gray-100 p-3 border-2 border-black mt-4">
+                        <p class="font-bold text-xs">費用包含：</p>
+                        <p class="text-[12px]">專車司機、在地嚮導、瀑布門票、村落捐贈金、景點入場費、飲用水</p>
+                    </div>
+                </div>
+                <div class="mt-6 flex justify-between items-center">
+                    <span class="pixel-font text-blue-600 text-xs">TOTAL: [填寫]</span>
+                    <button class="pixel-btn pixel-font">Book</button>
+                </div>
+            </div>
+
+            <div class="pixel-card bg-white p-6 pixel-border flex flex-col">
+                <div class="section-tag pixel-font text-[10px] bg-yellow-400">02 North Waterfall</div>
+                <h2 class="text-xl font-black mb-4">北龍目：頂級瀑布健行</h2>
+                <div class="flex-grow space-y-3 text-sm">
+                    <p class="font-bold border-b-2 border-dashed border-gray-300 pb-1">🕒 時長：7-8 小時</p>
+                    <ul class="space-y-2">
+                        <li>📍 <b>傳統市場:</b> 體驗在地人日常生活</li>
+                        <li>📍 <b>雙瀑布健行:</b> 1.5-2 小時輕健行芬多精之旅</li>
+                        <li>📍 <b>在地餐廳:</b> 於 Senaru 享用道地午餐</li>
+                        <li>📍 <b>傳統村落:</b> 探訪薩薩克族傳統建築</li>
+                    </ul>
+                    <div class="bg-gray-100 p-3 border-2 border-black mt-4">
+                        <p class="font-bold text-xs">費用包含：</p>
+                        <p class="text-[12px]">專車、在地嚮導、瀑布門票、村落捐贈、飲用水</p>
+                    </div>
+                </div>
+                <div class="mt-6 flex justify-between items-center">
+                    <span class="pixel-font text-blue-600 text-xs">TOTAL: [填寫]</span>
+                    <button class="pixel-btn pixel-font">Book</button>
+                </div>
+            </div>
+
+            <div class="pixel-card bg-white p-6 pixel-border flex flex-col">
+                <div class="section-tag pixel-font text-[10px] bg-pink-400">03 South Beaches</div>
+                <h2 class="text-xl font-black mb-4">南龍目：絕美海灘之旅</h2>
+                <div class="flex-grow space-y-3 text-sm">
+                    <p class="font-bold border-b-2 border-dashed border-gray-300 pb-1">🕒 時長：7-8 小時</p>
+                    <ul class="space-y-2">
+                        <li>📍 <b>手工編織村:</b> 參觀傳統織布工藝</li>
+                        <li>📍 <b>Selong Belanak:</b> 衝浪與白沙灘勝地</li>
+                        <li>📍 <b>Mawun & Kuta:</b> 壯觀海灣與熱鬧海灘</li>
+                        <li>📍 <b>Merese Hill:</b> 令人屏息的海岸丘陵全景</li>
+                    </ul>
+                    <div class="bg-gray-100 p-3 border-2 border-black mt-4">
+                        <p class="font-bold text-xs">費用包含：</p>
+                        <p class="text-[12px]">專車司機、村落導覽、海灘入場費、飲用水</p>
+                    </div>
+                </div>
+                <div class="mt-6 flex justify-between items-center">
+                    <span class="pixel-font text-blue-600 text-xs">TOTAL: [填寫]</span>
+                    <button class="pixel-btn pixel-font">Book</button>
+                </div>
+            </div>
+
+            <div class="pixel-card bg-white p-6 pixel-border flex flex-col">
+                <div class="section-tag pixel-font text-[10px] bg-blue-400">04 Secret Gilis</div>
+                <h2 class="text-xl font-black mb-4">西南秘境：吉利島浮潛</h2>
+                <div class="flex-grow space-y-3 text-sm">
+                    <p class="font-bold border-b-2 border-dashed border-gray-300 pb-1">🕒 時長：7-8 小時</p>
+                    <ul class="space-y-2">
+                        <li>📍 <b>Gili Nanggu:</b> 繽紛珊瑚與熱帶魚群浮潛</li>
+                        <li>📍 <b>Gili Sudak:</b> 叢林珊瑚礁探索</li>
+                        <li>📍 <b>Gili Kedis:</b> 夢幻超迷你白沙洲小島</li>
+                        <li>📍 <b>起點:</b> 支援 Senggigi 或 Kuta 接送</li>
+                    </ul>
+                    <div class="bg-gray-100 p-3 border-2 border-black mt-4">
+                        <p class="font-bold text-xs">費用包含：</p>
+                        <p class="text-[12px]">專車、私家船、浮潛裝備與教練、飲用水</p>
+                    </div>
+                </div>
+                <div class="mt-6 flex justify-between items-center">
+                    <span class="pixel-font text-blue-600 text-xs">TOTAL: [填寫]</span>
+                    <button class="pixel-btn pixel-font">Book</button>
+                </div>
+            </div>
+
+            <div class="pixel-card bg-white p-6 pixel-border flex flex-col">
+                <div class="section-tag pixel-font text-[10px] bg-cyan-400">05 NW Gilis</div>
+                <h2 class="text-xl font-black mb-4">西北三島：玻璃底船浮潛</h2>
+                <div class="flex-grow space-y-3 text-sm">
+                    <p class="font-bold border-b-2 border-dashed border-gray-300 pb-1">🕒 時長：7-8 小時</p>
+                    <ul class="space-y-2">
+                        <li>📍 <b>Gili Trawangan:</b> 尋找野生海龜身影</li>
+                        <li>📍 <b>Gili Meno:</b> 水下雕像、海龜與珊瑚</li>
+                        <li>📍 <b>Gili Air:</b> 豐富多樣的魚類花園</li>
+                        <li>📍 <b>Malimbu Hill:</b> 壯闊海岸線全景</li>
+                    </ul>
+                    <div class="bg-gray-100 p-3 border-2 border-black mt-4">
+                        <p class="font-bold text-xs">費用包含：</p>
+                        <p class="text-[12px]">專車、私家玻璃底船、浮潛裝備與教練、飲用水</p>
+                    </div>
+                </div>
+                <div class="mt-6 flex justify-between items-center">
+                    <span class="pixel-font text-blue-600 text-xs">TOTAL: [填寫]</span>
+                    <button class="pixel-btn pixel-font">Book</button>
+                </div>
+            </div>
+
+            <div class="pixel-card bg-white p-6 pixel-border flex flex-col">
+                <div class="section-tag pixel-font text-[10px] bg-red-400">06 Pink Beach</div>
+                <h2 class="text-xl font-black mb-4">粉紅海灘：浪漫海島遊</h2>
+                <div class="flex-grow space-y-3 text-sm">
+                    <p class="font-bold border-b-2 border-dashed border-gray-300 pb-1">🕒 從 Kuta 出發</p>
+                    <ul class="space-y
